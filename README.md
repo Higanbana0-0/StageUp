@@ -1,75 +1,9 @@
-# Nuxt Minimal Starter
+# StageUp — เว็บแอปพลิเคชันจองคิวห้องซ้อมดนตรีและจับคู่หาเพื่อนร่วมวง
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+**เทคโนโลยีที่ใช้:** Nuxt, Vue.js, Tailwind CSS, Geolocation API
 
-## Setup
+### รายละเอียดผลงาน
 
-Make sure to install dependencies:
-
-```bash
-# npm
-npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+- พัฒนาเว็บแอปพลิเคชันสำหรับค้นหาร้านห้องซ้อมดนตรีในพื้นที่ใกล้เคียง พร้อมระบบตรวจสอบสถานะห้องว่างและเลือกเครื่องดนตรีที่ต้องการเล่นแบบเรียลไทม์
+- ออกแบบระบบสร้างปาร์ตี้สาธารณะ (Party Matching) ให้ผู้ใช้งานเปิดห้องซ้อมและประกาศหาผู้เล่นในตำแหน่งที่ยังว่าง โดยคัดกรองจากระยะทางและความสนใจในพื้นที่ใกล้เคียง
+- พัฒนาส่วนติดต่อผู้ใช้งาน (UI) แบบ Responsive ด้วย Vue.js, Nuxt และ Tailwind CSS ให้ใช้งานง่ายทั้งบนคอมพิวเตอร์และมือถือ
